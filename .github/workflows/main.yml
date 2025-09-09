@@ -1,0 +1,12 @@
+100MB DAILY
+[</>] [Connection Method] : 3
+[</>] [Payload] : GET wss:\/\/sbcheckout.payfort.com HTTP\/1.1[crlf]Host: [cf][crlf]Connection: upgrade[crlf]Upgrade: websocket[crlf][crlf]
+[</>] [Custom Host] : sbcheckout.payfort.com
+[</>] [SSL/SNI] : 172.66.0.251
+[</>] [Custom Resolver] : 1.1.1.1
+[</>] [DNS Primary Host] : ns.hat53.com
+[</>] [Use realm host?] : True
+[</>] [Realm Host] : site1.blogstar.net
+[</>] [Override Host?] : False
+[</>] [Primary host address] : 204.48.30.222
+[</>] [Server Port] : 443
